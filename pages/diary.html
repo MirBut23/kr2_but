@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебный дневник - Портфолио</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="icon" href="../images/i.jpg" sizes="16x16" type="image/png">
+    <style>
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #667eea, #764ba2);
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 25px;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -33px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #667eea;
+            border: 3px solid white;
+            box-shadow: 0 0 0 3px #667eea;
+        }
+        
+        .status-completed {
+            color: #28a745;
+        }
+        
+        .status-in-progress {
+            color: #ffc107;
+        }
+        
+        .status-pending {
+            color: #6c757d;
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+    <div class="container-fluid p-0">
+        <!-- Хедер -->
+        <header class="gradient-bg text-white py-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-8 text-center text-md-start">
+                        <h1 class="display-6 fw-bold mb-2">Алексей Б</h1>
+                        <p class="lead mb-0 opacity-85">Учебный дневник</p>
+                    </div>
+                    <div class="col-md-4 text-center text-md-end">
+                        <div class="floating-card">
+                            <i class="bi bi-journal display-6 opacity-75"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Навигация -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="../index.html">
+                                <i class="bi bi-house me-1"></i>Главная
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="projects.html">
+                                <i class="bi bi-folder me-1"></i>Проекты
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="diary.html">
+                                <i class="bi bi-journal me-1"></i>Дневник
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html">
+                                <i class="bi bi-telephone me-1"></i>Контакты
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="navbar-text">
+                        <small class="text-light opacity-75">ЭФБО-14-24</small>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container my-5">
+            <!-- Заголовок -->
+            <section class="mb-4">
+                <div class="row">
+                    <div class="col-12">
+                        <h2 class="text-primary mb-3">
+                            <i class="bi bi-graph-up me-2"></i>Мой учебный прогресс
+                        </h2>
+                    </div>
+                </div>
+            </section>
+
+            <div class="row">
+                <!-- Левая колонка - Хронология -->
+                <div class="col-lg-6 mb-5">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="card-header bg-light py-3">
+                            <h5 class="card-title mb-0">
+                                <i class="bi bi-clock-history text-primary me-2"></i>
+                                История обучения
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="timeline">
+                                <!-- Запись 1 -->
+                                <div class="timeline-item">
+                                    <div class="card border-0 shadow-sm mb-3">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                                <h6 class="card-title text-primary mb-0">Верстка макета сайта</h6>
+                                                <span class="badge bg-success">
+                                                    <i class="bi bi-check-circle me-1"></i>Завершено
+                                                </span>
+                                            </div>
+                                            <p class="text-muted small mb-2">15 декабря 2024</p>
+                                            <p class="card-text small">Создание адаптивного макета портфолио с использованием Bootstrap 5 и кастомных стилей.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Запись 2 -->
+                                <div class="timeline-item">
+                                    <div class="card border-0 shadow-sm mb-3">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                                <h6 class="card-title text-primary mb-0">JavaScript основы</h6>
+                                                <span class="badge bg-success">
+                                                    <i class="bi bi-check-circle me-1"></i>Завершено
+                                                </span>
+                                            </div>
+                                            <p class="text-muted small mb-2">10 декабря 2024</p>
+                                            <p class="card-text small">Изучение базовых концепций JavaScript: переменные, функции, DOM-манипуляции.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Запись 3 -->
+                                <div class="timeline-item">
+                                    <div class="card border-0 shadow-sm mb-3">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                                <h6 class="card-title text-primary mb-0">Работа с формами</h6>
+                                                <span class="badge bg-warning text-dark">
+                                                    <i class="bi bi-arrow-clockwise me-1"></i>В процессе
+                                                </span>
+                                            </div>
+                                            <p class="text-muted small mb-2">5 декабря 2024</p>
+                                            <p class="card-text small">Валидация форм, обработка событий, создание интерактивных элементов интерфейса.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Запись 4 -->
+                                <div class="timeline-item">
+                                    <div class="card border-0 shadow-sm mb-3">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                                <h6 class="card-title text-primary mb-0">Адаптивный дизайн</h6>
+                                                <span class="badge bg-warning text-dark">
+                                                    <i class="bi bi-arrow-clockwise me-1"></i>В процессе
+                                                </span>
+                                            </div>
+                                            <p class="text-muted small mb-2">1 декабря 2024</p>
+                                            <p class="card-text small">Media queries, mobile-first подход, оптимизация для различных устройств.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Запись 5 -->
+                                <div class="timeline-item">
+                                    <div class="card border-0 shadow-sm mb-3">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                                <h6 class="card-title text-primary mb-0">React компоненты</h6>
+                                                <span class="badge bg-secondary">
+                                                    <i class="bi bi-clock me-1"></i>В планах
+                                                </span>
+                                            </div>
+                                            <p class="text-muted small mb-2">25 ноября 2024</p>
+                                            <p class="card-text small">Изучение React.js, создание компонентов, работа с состоянием и пропсами.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Правая колонка - Прогресс курсов -->
+                <div class="col-lg-6 mb-5">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="card-header bg-light py-3">
+                            <h5 class="card-title mb-0">
+                                <i class="bi bi-book text-primary me-2"></i>
+                                Текущие курсы
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <!-- Курс 1 -->
+                            <div class="mb-4">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h6 class="text-primary mb-0">Веб-разработка</h6>
+                                    <span class="text-primary fw-bold">90%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-primary progress-bar-animated" style="width: 90%"></div>
+                                </div>
+                                <p class="small text-muted mt-2 mb-0">HTML, CSS, JavaScript, Bootstrap</p>
+                            </div>
+
+                            <!-- Курс 2 -->
+                            <div class="mb-4">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h6 class="text-success mb-0">JavaScript</h6>
+                                    <span class="text-success fw-bold">70%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-success progress-bar-animated" style="width: 70%"></div>
+                                </div>
+                                <p class="small text-muted mt-2 mb-0">ES6+, DOM, AJAX, LocalStorage</p>
+                            </div>
+
+                            <!-- Курс 3 -->
+                            <div class="mb-4">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h6 class="text-info mb-0">React</h6>
+                                    <span class="text-info fw-bold">50%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-info progress-bar-animated" style="width: 50%"></div>
+                                </div>
+                                <p class="small text-muted mt-2 mb-0">Компоненты, Hooks, Router, State</p>
+                            </div>
+
+                            <!-- Курс 4 -->
+                            <div class="mb-4">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h6 class="text-warning mb-0">Базы данных</h6>
+                                    <span class="text-warning fw-bold">30%</span>
+                                </div>
+                                <div class="progress" style="height: 8px;">
+                                    <div class="progress-bar bg-warning progress-bar-animated" style="width: 30%"></div>
+                                </div>
+                                <p class="small text-muted mt-2 mb-0">SQL, MongoDB, схемы, запросы</p>
+                            </div>
+
+                            <!-- Статистика -->
+                            <div class="card bg-light border-0 mt-4">
+                                <div class="card-body text-center">
+                                    <div class="row">
+                                        <div class="col-4">
+                                            <h4 class="text-primary mb-0">12</h4>
+                                            <small class="text-muted">Проектов</small>
+                                        </div>
+                                        <div class="col-4">
+                                            <h4 class="text-success mb-0">8</h4>
+                                            <small class="text-muted">Завершено</small>
+                                        </div>
+                                        <div class="col-4">
+                                            <h4 class="text-warning mb-0">4</h4>
+                                            <small class="text-muted">В работе</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Кнопка добавления записи -->
+            <section class="mb-5">
+                <div class="card gradient-bg text-white border-0 shadow-lg">
+                    <div class="card-body p-4 text-center">
+                        <h5 class="card-title mb-3">Добавить новую запись в дневник</h5>
+                        <p class="card-text opacity-85 mb-3">
+                            Отслеживайте свой прогресс и достижения в обучении
+                        </p>
+                        <button class="btn btn-light btn-lg px-4" data-bs-toggle="modal" data-bs-target="#addEntryModal">
+                            <i class="bi bi-plus-circle me-2"></i>Добавить запись
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Футер -->
+        <footer class="bg-dark text-white py-4">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="mb-0 text-light opacity-75">&copy; 2025 Портфолио студента. Все права защищены.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a href="contacts.html" class="text-white text-decoration-none me-3">Контакты</a>
+                        <a href="#" class="text-white text-decoration-none">Политика конфиденциальности</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Модальное окно добавления записи -->
+    <div class="modal fade" id="addEntryModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Новая запись в дневнике</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Дата</label>
+                            <input type="date" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Тема/Задача</label>
+                            <input type="text" class="form-control" placeholder="Что вы изучали?">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Описание</label>
+                            <textarea class="form-control" rows="3" placeholder="Опишите ваш прогресс..."></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Статус</label>
+                            <select class="form-select">
+                                <option value="completed">Завершено</option>
+                                <option value="in-progress">В процессе</option>
+                                <option value="planned">В планах</option>
+                            </select>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отмена</button>
+                    <button type="button" class="btn btn-primary">Добавить запись</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
